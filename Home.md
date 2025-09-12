@@ -1,4 +1,4 @@
-# Valorant Project Wiki
+﻿# Valorant Project Wiki
 
 > 발로란트 클론 코딩 프로젝트의 핵심 시스템을 기록하고 공유하는 기술 위키입니다.
 
@@ -32,3 +32,4 @@
 > 회고에서 논의된 기술 부채를 실제로 어떻게 개선할 수 있는지 구체적인 코드로 제시합니다.
 
 *   [**4.1. GameplayCue 리팩토링 예시**](./4.1_Refactoring_Example-GameplayCue.md) - Multicast RPC를 GameplayCue 시스템으로 전환하는 리팩토링 사례를 분석합니다.
+
